@@ -1,0 +1,46 @@
+@font-face{
+    font-family: "Fake Indetity";
+    src: url("../fonts/Cocoa\ Delight\ Demo.otf");
+}
+
+
+h1{
+    
+    color:aquamarine;
+    letter-spacing: 20px;
+    word-spacing: 20px;
+    font-family: "Fake Indetity";
+
+}
+
+
+
+
+
+
+
+p{
+    text-indent: 50px;
+    text-align:center;
+    writing-mode: vertical-lr;
+}
+
+h2{
+    text-decoration: overline;
+}
+
+h3{
+    text-decoration:line-through;
+}
+
+
+h4{
+    text-decoration:underline;
+}
+
+img {
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+
+
